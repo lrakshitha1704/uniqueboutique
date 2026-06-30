@@ -1,0 +1,33 @@
+[
+  {
+    "id": "e1",
+    "productId": "p1",
+    "productName": "Kanjeevaram Emerald Zari Silk",
+    "customerName": "Ananya Krishnan",
+    "email": "ananya.k@example.com",
+    "phone": "+91 98765 43210",
+    "message": "Is this available in a deep maroon as well? Need it for a wedding on Aug 14.",
+    "status": "New",
+    "createdAt": "2026-06-25T08:30:00.000Z"
+  },
+  {
+    "id": "e2",
+    "productId": "p2",
+    "productName": "Ivory Organza Sequence Drape",
+    "customerName": "Meera Iyer",
+    "email": "meera.iyer@example.com",
+    "phone": "+91 90000 11122",
+    "message": "Can the blouse be custom stitched to size 38? Also asking about delivery to Bengaluru.",
+    "status": "Responded",
+    "createdAt": "2026-06-20T11:15:00.000Z"
+  },
+  {
+    "id": "e3",
+    "customerName": "Divya Shah",
+    "email": "divya.shah@example.com",
+    "phone": "+91 99887 76655",
+    "message": "Looking for bridal sarees in the 25k-35k range, pure silk only. Could you share a curated list?",
+    "status": "New",
+    "createdAt": "2026-06-27T14:05:00.000Z"
+  }
+]

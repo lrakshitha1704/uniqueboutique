@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf7ee;
+  color: #211f1a;
+}
+
+::selection {
+  background-color: #e8c547;
+  color: #07271d;
+}
+
+/* Signature feather-rule divider: a thin gradient line that frames section labels */
+.feather-rule {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.feather-rule::before,
+.feather-rule::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, currentColor, transparent);
+  opacity: 0.4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
